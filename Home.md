@@ -1,5 +1,5 @@
 # Screenshots
 
-![](https://vgy.me/ChV2JA.png)
+![](https://vgy.me/poqYsV.gif)
 
 
